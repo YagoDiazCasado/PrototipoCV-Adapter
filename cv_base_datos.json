@@ -1,0 +1,129 @@
+{
+  "cvs": [
+    {
+      "id": 1,
+      "archivo": "cv_prueba.pdf",
+      "fecha_procesado": "2026-06-02",
+      "datos": {
+        "personal_info": {
+          "nombre": "Yago Díaz Casado",
+          "email": "yago.d.casado@gmail.com",
+          "telefono": "+34-636 20 77 18",
+          "ubicacion": "Madrid, España",
+          "linkedin": ""
+        },
+        "skills": {
+          "Java": [
+            "Java SE.21",
+            "Java JPA/Hibernate",
+            "Java FX",
+            "Java SpringBoot"
+          ],
+          "MySQL": [],
+          "PostgreSQL": [],
+          "MongoDB": [],
+          "C#": [
+            "VisualBasic (Básico)"
+          ],
+          "JavaScript": [
+            "JavaScript (Básico)"
+          ],
+          "CSS": [],
+          "HTML": []
+        },
+        "additional_Skills": {
+          "Animación 3D": [
+            "Maya",
+            "ZBrush",
+            "Rigging 3D",
+            "Composición",
+            "Modelado 3D orgánico",
+            "Retopología",
+            "Texturizado en Substance"
+          ],
+          "Modelado": [],
+          "Diseño de StoryBoards": [],
+          "Diseño de Personajes": []
+        },
+        "soft_skills": {
+          "Idiomas": [
+            "Castellano: Nativo. Inglés: Nivel alto."
+          ],
+          "Trabajo en equipo": []
+        },
+        "descriptions": [
+          {
+            "texto": "Estoy enfocado en aprovechar el tiempo de manera productiva y en buscar aportar valor a cada proyecto en el que participo.",
+            "tono": "profesional",
+            "tags": [
+              "trabajo en equipo",
+              "liderazgo"
+            ]
+          },
+          {
+            "texto": "Durante mi formación no he parado de experimentar por mi cuenta, y ahora, puedo decir que me apasiona involucrarme en retos que exijan todo de mí.",
+            "tono": "profesional",
+            "tags": [
+              "aprendizaje continuo",
+              "innovación"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "empresa": "Max Valley",
+            "cargo": "Animador 3D",
+            "fechas": "",
+            "descripcion_tareas": "Prácticas en Max Valley como Animador 3D. Diseño de personajes. Confección de Story Boards. Ilustrador de portadas.",
+            "tags": [
+              "animación 3d",
+              "creatividad"
+            ]
+          },
+          {
+            "empresa": "Fraternidad Muprespa",
+            "cargo": "Desarrollador",
+            "fechas": "",
+            "descripcion_tareas": "Prácticas en Fraternidad Muprespa como Desarrollador. Migración de código (visual Basic -> C#). Refactorización de código para reducir complejidad (O(n)). Aplicación de nuevas funcionalidades sobre código existente en C#. Git, Jira, Visual Studio y Confluence.",
+            "tags": [
+              "desarrollo",
+              "innovación"
+            ]
+          }
+        ],
+        "education": [
+          {
+            "institucion": "IES Virgen de la Paloma",
+            "titulo": "",
+            "fechas": "",
+            "tags": []
+          },
+          {
+            "institucion": "Colegio Calasancio",
+            "titulo": "",
+            "fechas": "",
+            "tags": []
+          },
+          {
+            "institucion": "U-tad centro tecnológico",
+            "titulo": "Grado superior en Animaciòn 3D y Entornos Interactivos",
+            "fechas": "",
+            "tags": [
+              "animación 3d",
+              "programación"
+            ]
+          },
+          {
+            "institucion": "U-tad centro tecnológico",
+            "titulo": "Grado superior en Desarrollo de Aplicaciones Multiplataforma",
+            "fechas": "",
+            "tags": [
+              "desarrollo",
+              "programación"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

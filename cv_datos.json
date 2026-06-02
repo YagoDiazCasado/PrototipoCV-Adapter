@@ -1,0 +1,110 @@
+{
+  "personal_info": {
+    "nombre": "Yago Díaz Casado",
+    "email": "yago.d.casado@gmail.com",
+    "telefono": "+34-636 20 77 18",
+    "ubicacion": "Madrid, España",
+    "linkedin": ""
+  },
+  "skills": {
+    "Java": [
+      "Java SE.21",
+      "Java JPA/Hibernate",
+      "Java FX",
+      "Java SpringBoot"
+    ],
+    "MySQL": [],
+    "PostgreSQL": [],
+    "MongoDB": [],
+    "C#": [],
+    "VisualBasic": [
+      "Básico"
+    ],
+    "JavaScript": [
+      "Básico"
+    ],
+    "CSS": [],
+    "HTML": []
+  },
+  "additional_Skills": {
+    "Animación 3D": [
+      "Maya",
+      "ZBrush",
+      "Rigging 3D",
+      "Composición",
+      "Modelado 3D orgánico",
+      "Retopología",
+      "Texturizado en Substance"
+    ],
+    "Modelado": [],
+    "ANIMACION": []
+  },
+  "soft_skills": {
+    "Idiomas": [
+      "Castellano: Nativo, Inglés: Nivel alto"
+    ]
+  },
+  "descriptions": [
+    {
+      "texto": "Estoy enfocado en aprovechar el tiempo de manera productiva y en buscar aportar valor a cada proyecto en el que participo.",
+      "tono": "entusiasta",
+      "tags": [
+        "productividad",
+        "aportación al equipo"
+      ]
+    },
+    {
+      "texto": "Durante mi formación no he parado de experimentar por mi cuenta, y ahora, puedo decir que me apasiona involucrarme en retos que exijan todo de mí.",
+      "tono": "entusiasta",
+      "tags": [
+        "aprendizaje continuo",
+        "retos"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "empresa": "Max Valley",
+      "cargo": "Animador 3D",
+      "fechas": "Prácticas",
+      "descripcion_tareas": "Diseño de personajes, Confección de Story Boards, Ilustrador de portadas",
+      "tags": [
+        "animación 3D",
+        "diseño de personajes"
+      ]
+    },
+    {
+      "empresa": "Fraternidad Muprespa",
+      "cargo": "Desarrollador",
+      "fechas": "Marzo 2025 - Junio 2025",
+      "descripcion_tareas": "Migración de código (visual Basic -> C#), Refactorización de código para reducir complejidad, Aplicación de nuevas funcionalidades sobre código existente en C#",
+      "tags": [
+        "desarrollo de software",
+        "migración de código"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institucion": "U-tad centro tecnológico",
+      "titulo": "Grado superior en Animaciòn 3D y Entornos Interactivos",
+      "fechas": "",
+      "tags": [
+        "animación 3D",
+        "entornos interactivos"
+      ]
+    },
+    {
+      "institucion": "IES Virgen de la Paloma",
+      "titulo": "",
+      "fechas": "",
+      "tags": []
+    },
+    {
+      "institucion": "Colegio Calasancio",
+      "titulo": "",
+      "fechas": "",
+      "tags": []
+    }
+  ]
+}

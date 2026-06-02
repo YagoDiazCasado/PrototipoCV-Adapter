@@ -1,0 +1,73 @@
+INSTRUCCIONES PARA CREAR UN ENTORNO VIRTUAL EN PYTHON
+======================================================
+
+REQUISITOS PREVIOS
+------------------
+- Tener Python instalado. En este proyecto se usa Python 3.12.
+  Verificar con: python --version  (o python3 / python3.12 según el sistema)
+
+
+PASO 1 - CREAR EL ENTORNO VIRTUAL
+----------------------------------
+Desde la carpeta raíz del proyecto, ejecutar:
+
+  python -m venv venv
+
+Esto crea una carpeta llamada "venv" con el intérprete y pip aislados.
+
+
+PASO 2 - ACTIVAR EL ENTORNO VIRTUAL
+-------------------------------------
+Windows (PowerShell):
+  .\venv\Scripts\Activate.ps1
+
+Windows (CMD):
+  .\venv\Scripts\activate.bat
+
+Linux / macOS:
+  source venv/bin/activate
+
+Cuando el entorno está activo, el prompt mostrará "(venv)" al inicio.
+
+
+PASO 3 - INSTALAR LAS DEPENDENCIAS
+------------------------------------
+Con el entorno activo, instalar las librerías necesarias:
+
+  pip install pymupdf ollama
+
+  - pymupdf : lectura y procesamiento de archivos PDF (se importa como "fitz")
+  - ollama  : cliente para comunicarse con el servidor local de Ollama
+
+
+PASO 4 - VERIFICAR LA INSTALACIÓN
+-----------------------------------
+  pip list
+
+Deberías ver "pymupdf" y "ollama" en la lista.
+
+
+PASO 5 - EJECUTAR EL PROYECTO
+-------------------------------
+Con el entorno activo:
+
+  python main.py
+
+Asegúrate de tener:
+  - Ollama corriendo localmente (ollama serve)
+  - El modelo llama3.1 descargado (ollama pull llama3.1)
+  - El archivo cv_prueba.pdf en la misma carpeta que main.py
+
+
+DESACTIVAR EL ENTORNO VIRTUAL
+-------------------------------
+Cuando termines de trabajar:
+
+  deactivate
+
+
+NOTAS
+------
+- La carpeta "venv" NO debe subirse al repositorio. Agrégala al .gitignore.
+- Si otro desarrollador clona el proyecto, debe repetir los pasos 1 al 3.
+- Para recrear el entorno desde cero, borra la carpeta "venv" y repite el proceso.
